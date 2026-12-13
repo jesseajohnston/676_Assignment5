@@ -1,0 +1,35 @@
+============================================================
+                   QUALITY CONTROL REPORT                   
+============================================================
+
+Source Collections
+------------------------------------------------------------
+LOC Fashion Collection items                              43
+LOC Hats Collection items                                 44
+Total items                                               87
+
+Transformation Script Results
+------------------------------------------------------------
+Manifest rows loaded                                85 of 87
+Items that failed in harvest                               2
+    - /resource/cph.3b48423/
+    - /resource/ds.01011/
+Duplicates removed                                         1
+Metadata records loaded                                   84
+Blank required fields                                      0
+
+Images
+------------------------------------------------------------
+Items with an image                                    84/84
+
+Collection Builder Site QC
+------------------------------------------------------------
+Fashion items transferred                                 42
+Hats items transferred                                    42
+Images loaded to site                                     84
+
+Omeka Site QC
+------------------------------------------------------------
+Fashion items transferred                                 42
+Hats items transferred                                    42
+Images and Thumbnails loaded to site                      84
